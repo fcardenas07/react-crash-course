@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@theme {
+  --default-font-family: Roboto, sans-serif;
+  --grid-cols-70-30: 70% 28%;
+}
